@@ -2,7 +2,7 @@ Welcome to the TranslationTool wiki!
 
 # Project purpose
 
-Assuming you are an Android Developer, you need values-de/string.xml, values-fr/string.xml, values-es/string.xml or other translations for your strings in entire app!
+Assuming you are an Android Developer, you need values-de/string.xml, values-fr/string.xml, values-es/string.xml or other translations for your strings in entire app. This project will help you to do so.
 
 # how to use
 
