@@ -8,10 +8,15 @@ Assuming you are an Android Developer, you need values-de/string.xml, values-fr/
 
 clone this repo
 open main.kt and edit with desired params: 
+
 pathToXmlFile(strings.xml), 
+
 sourceLanguage(`auto` for autodetect the language, but it is your source language), 
+
 targetLanguage(desired language you want translate to)
 
+
 and that's it! no api keys, easy-peasy.
+
 
 enjoy!
