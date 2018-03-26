@@ -6,8 +6,7 @@ Assuming you are an Android Developer, you need values-de/string.xml, values-fr/
 
 # how to use
 
-clone this repo
-open main.kt and edit with desired params: 
+clone this repo, open main.kt and edit code with desired params: 
 
 pathToXmlFile(strings.xml), 
 
